@@ -1,0 +1,54 @@
+{
+    "products": [
+      {
+        "id": 1,
+        "title": "Bluflower",
+        "description": "A blue flower that lightens your environment",
+        "price": 300,
+        "thumbnail": "https://picsum.photos/640/280",
+        "quantity" : 1
+      },
+      {
+        "id": 2,
+        "title": "Sunflower",
+        "description": "The sun flower flows and shines brighter",
+        "price": 400,
+        "thumbnail": "https://picsum.photos/640/280",
+        "quantity" : 1
+      },
+      {
+        "id": 3,
+        "title": "Hibiscus",
+        "description": "Purple hibscus grows well.",
+        "price": 200,
+        "category": "plants",
+        "thumbnail": "https://picsum.photos/640/280",
+        "quantity" : 1
+      },
+      {
+        "id": 4,
+        "title": "Lily",
+        "description": "Lily grows well.",
+        "price": 280,
+        "thumbnail": "https://picsum.photos/640/280",
+        "quantity" : 1
+      },
+      {
+        "id": 5,
+        "title": "Yellow flower ",
+        "description": "The flower is yellow and bright.",
+        "price": 400,
+        "thumbnail": "https://picsum.photos/640/280",
+        "quantity" : 1
+      },
+      {
+        "id": 6,
+        "title": "Queen bee",
+        "description": "Queen bee is the best flower",
+        "price": 500,
+        "thumbnail": "https://picsum.photos/640/280",
+        "quantity" : 1
+      }
+    ]
+  }
+  
